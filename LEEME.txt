@@ -1,0 +1,51 @@
+# Mi Hogar Limpio — PWA
+
+## Archivos incluidos
+
+```
+index.html      ← App principal
+manifest.json   ← Configuración PWA
+sw.js           ← Service Worker (offline)
+icon-192.png    ← Ícono de la app
+icon-512.png    ← Ícono de la app (alta resolución)
+```
+
+## Cómo instalar en tu teléfono
+
+### Opción A — Hosting gratuito con Netlify (recomendado, 5 minutos)
+
+1. Entrá a https://netlify.com y creá una cuenta gratuita
+2. En el dashboard, arrastrá la CARPETA completa al área "Deploy manually"
+3. Netlify te da una URL tipo `https://tu-app.netlify.app`
+4. Abrís esa URL desde el navegador del teléfono
+5. En Android (Chrome): menú ⋮ → "Agregar a pantalla de inicio"
+   En iPhone (Safari): botón compartir → "Agregar a pantalla de inicio"
+
+### Opción B — Hosting gratuito con GitHub Pages
+
+1. Creá un repositorio en GitHub
+2. Subí todos los archivos
+3. En Settings → Pages → seleccioná la rama main
+4. Usás la URL que te da GitHub desde el teléfono
+
+### Opción C — Servidor local en tu red WiFi (sin internet)
+
+Si tenés una PC en la misma red WiFi que el teléfono:
+
+1. Instalá Node.js en la PC (nodejs.org)
+2. Abrí una terminal en la carpeta de la app
+3. Ejecutá: `npx serve .`
+4. Te muestra una IP tipo `192.168.1.X:3000`
+5. Escribís esa IP en el navegador del teléfono
+
+## Datos e historial
+
+- Todo se guarda en el teléfono (localStorage del navegador)
+- No se sube nada a internet
+- El historial persiste aunque cierres la app
+- Podés exportarlo en Excel desde la sección Historial
+
+## Funciona offline
+
+Una vez que abriste la app al menos una vez con conexión,
+funciona completamente sin internet gracias al Service Worker.
